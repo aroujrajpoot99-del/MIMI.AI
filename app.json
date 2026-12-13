@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "MIMI AI",
+    "slug": "mimi-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090914"
+    },
+    "android": {
+      "package": "com.mimi.ai",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
