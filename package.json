@@ -1,23 +1,14 @@
 {
-  "name": "mimi-ai",
+  "name": "mimi-ai-backend",
   "version": "1.0.0",
   "private": true,
-  "main": "node_modules/expo/AppEntry.js",
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "web": "expo start --web"
-  },
+  "type": "module",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
   "dependencies": {
-    "@react-native-async-storage/async-storage": "2.2.0",
-    "expo": "~54.0.0",
-    "expo-image-picker": "~17.0.8",
-    "expo-speech": "~14.0.7",
-    "expo-status-bar": "~3.0.9",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
-  },
-  "devDependencies": {
-    "@babel/core": "^7.25.2"
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0"
   }
 }
